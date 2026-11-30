@@ -1,0 +1,86 @@
+{
+  "room_name": "Taco_Rico Office (rescued plan)",
+  "provenance": "Real room geometry extracted from Nestor's rescued plan catalog: files/rescued-plans/Taco_Rico/Taco_Rico.json, floor 1, the region labeled 'Office'. The rescued plans are hand-drawn plans recovered from the dead .floorplan app, not LiDAR captures; no exported plan.json from the RoomPlan app exists on this machine, so this real room stands in as the demo geometry.",
+  "units": "meters",
+  "dimensions_m": {
+    "width": 2.27,
+    "depth": 3.05,
+    "area_m2": 6.9
+  },
+  "walls": [
+    {
+      "id": "W1",
+      "length_m": 3.15,
+      "source": "hand plan (rescued catalog)",
+      "checked_with_tape": false,
+      "flagged_wrong": false,
+      "low_confidence": false
+    },
+    {
+      "id": "W2",
+      "length_m": 3.15,
+      "source": "hand plan (rescued catalog)",
+      "checked_with_tape": false,
+      "flagged_wrong": false,
+      "low_confidence": false
+    },
+    {
+      "id": "W3",
+      "length_m": 2.37,
+      "source": "hand plan (rescued catalog)",
+      "checked_with_tape": false,
+      "flagged_wrong": false,
+      "low_confidence": false
+    },
+    {
+      "id": "W4",
+      "length_m": 2.37,
+      "source": "hand plan (rescued catalog)",
+      "checked_with_tape": false,
+      "flagged_wrong": false,
+      "low_confidence": false
+    }
+  ],
+  "anchor_rule": {
+    "rule": "Verified tape/laser numbers never move; corrections absorb into the least-verified geometry.",
+    "verified_measurements": [],
+    "violations": [],
+    "status": "No verified (tape/laser) measurements are recorded for this room in the source plan, so nothing is anchored and every wall is fair game for re-measure advice. The source is a hand plan, which carries no verification flags."
+  },
+  "on_device_result": {
+    "dimensions": "2.27 m x 3.05 m",
+    "area": "6.9 m2",
+    "walls_settled": 4,
+    "anchor_rule": "No verified measurements recorded for this room; nothing anchored, nothing moved.",
+    "edge_checks": [
+      {
+        "edge": 1,
+        "polygon_edge_m": 2.27,
+        "wall_run_m": 2.37,
+        "difference_m": 0.1,
+        "segments": 1
+      },
+      {
+        "edge": 2,
+        "polygon_edge_m": 3.05,
+        "wall_run_m": 3.15,
+        "difference_m": 0.1,
+        "segments": 1
+      },
+      {
+        "edge": 3,
+        "polygon_edge_m": 2.27,
+        "wall_run_m": 2.37,
+        "difference_m": 0.1,
+        "segments": 1
+      },
+      {
+        "edge": 4,
+        "polygon_edge_m": 3.05,
+        "wall_run_m": 3.15,
+        "difference_m": 0.1,
+        "segments": 1
+      }
+    ]
+  }
+}
